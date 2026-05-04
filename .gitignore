@@ -1,0 +1,11 @@
+# Private config
+db.php
+
+# Uploaded user files
+assets/uploads/*
+!assets/uploads/default.png
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
